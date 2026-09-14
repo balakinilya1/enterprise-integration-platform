@@ -31,6 +31,27 @@ Architecture case study covering the synchronization of Business Partner data fr
 
 [View the project →](https://github.com/balakinilya1/business-partner-synchronization)
 
+### 02. Enterprise API Gateway
+
+**External Consumers → API Gateway → SAP Integration Suite → Backend Services**
+
+A centralized API Gateway solution for securely exposing and managing enterprise APIs, with a focus on authentication, API routing, security, monitoring and lifecycle management.
+
+**Topics:**
+
+- Solution Architecture
+- API Gateway
+- API Management
+- Authentication
+- Security
+- API Routing
+- Monitoring
+- Integration with SAP Integration Suite
+- Testing
+- Future Improvements
+
+[View the project →](https://github.com/balakinilya1/enterprise-api-gateway)
+
 ---
 
 ## Portfolio Structure
