@@ -52,6 +52,28 @@ A centralized API Gateway solution for securely exposing and managing enterprise
 
 [View the project →](https://github.com/balakinilya1/enterprise-api-gateway)
 
+### 02. Purchase Order Integration
+
+**SAP S/4HANA → SAP Integration Suite → External Procurement System**
+
+An integration solution for exchanging Purchase Order data between SAP S/4HANA and an external procurement system, with a focus on message transformation, reliable delivery, error handling and integration monitoring.
+
+**Topics:**
+
+- Solution Architecture
+- Integration Pattern
+- SAP Integration Suite
+- API Integration
+- Data Mapping
+- Message Transformation
+- Error Handling
+- Monitoring
+- Security
+- Testing
+- Future Improvements
+
+[View the project →](https://github.com/balakinilya1/purchase-order-integration)
+
 ---
 
 ## Portfolio Structure
