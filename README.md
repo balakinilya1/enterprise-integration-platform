@@ -74,6 +74,31 @@ An integration solution for exchanging Purchase Order data between SAP S/4HANA a
 
 [View the project →](https://github.com/balakinilya1/purchase-order-integration)
 
+### 03. Event-Driven Warehouse Integration
+
+**SAP S/4HANA → Enterprise Event Enablement → Advanced Event Mesh → SAP Integration Suite → Downstream Applications**
+
+An enterprise event-driven integration solution for propagating warehouse-related business events from SAP S/4HANA to multiple independent consumers. The solution focuses on loose coupling, event distribution, consumer-specific processing, security, monitoring and governed event contracts.
+
+**Topics:**
+
+* Solution Architecture
+* Event-Driven Integration
+* Publish/Subscribe Pattern
+* SAP Integration Suite
+* Advanced Event Mesh
+* Enterprise Event Enablement
+* Event Contract Governance
+* Consumer-Specific Transformation
+* Idempotent Processing
+* Security
+* Monitoring
+* Error Handling
+* Testing
+* Future Improvements
+
+[View the project →](https://github.com/balakinilya1/event-driven-warehouse-integration)
+
 ---
 
 ## Portfolio Structure
