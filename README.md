@@ -31,6 +31,7 @@ Architecture case study covering the synchronization of Business Partner data fr
 
 [View the project →](https://github.com/balakinilya1/business-partner-synchronization)
 
+
 ### 02. Enterprise API Gateway
 
 **External Consumers → API Gateway → SAP Integration Suite → Backend Services**
@@ -52,7 +53,8 @@ A centralized API Gateway solution for securely exposing and managing enterprise
 
 [View the project →](https://github.com/balakinilya1/enterprise-api-gateway)
 
-### 02. Purchase Order Integration
+
+### 03. Purchase Order Integration
 
 **SAP S/4HANA → SAP Integration Suite → External Procurement System**
 
@@ -74,7 +76,8 @@ An integration solution for exchanging Purchase Order data between SAP S/4HANA a
 
 [View the project →](https://github.com/balakinilya1/purchase-order-integration)
 
-### 03. Event-Driven Warehouse Integration
+
+### 04. Event-Driven Warehouse Integration
 
 **SAP S/4HANA → Enterprise Event Enablement → Advanced Event Mesh → SAP Integration Suite → Downstream Applications**
 
