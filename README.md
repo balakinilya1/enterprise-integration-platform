@@ -102,6 +102,33 @@ An enterprise event-driven integration solution for propagating warehouse-relate
 
 [View the project →](https://github.com/balakinilya1/event-driven-warehouse-integration)
 
+
+### 05. Salesforce Platform Events Integration
+
+**Salesforce → Salesforce Pub/Sub API → SAP Integration Suite → Downstream Applications**
+
+An event-driven integration solution for consuming Salesforce Platform Events in SAP Integration Suite using the Salesforce Pub/Sub Adapter. The solution focuses on event publication, asynchronous event consumption, OAuth 2.0 authentication, replay capabilities, data mapping, error handling and integration monitoring.
+
+**Topics:**
+
+* Solution Architecture
+* Event-Driven Integration
+* Salesforce Platform Events
+* Salesforce Pub/Sub API
+* SAP Integration Suite
+* Salesforce Pub/Sub Adapter
+* OAuth 2.0 Authentication
+* Event Subscription and Replay
+* Data Mapping
+* Error Handling
+* Monitoring
+* Security
+* Deployment Strategy
+* Testing
+* Future Improvements
+
+[View the project →](https://github.com/balakinilya1/salesforce-platform-events-pubsub-adapter)
+
 ---
 
 ## Portfolio Structure
